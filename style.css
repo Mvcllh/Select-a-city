@@ -1,0 +1,14 @@
+body { font-family: sans-serif; padding: 20px; line-height: 1.6; }
+.section { border-bottom: 1px solid #ccc; padding: 20px 0; }
+        
+#hoverBlock {
+    width: 200px;
+    height: 100px;
+    background-color: #f0f0f0;
+    border: 2px dashed #888;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.3s;
+    cursor: pointer;    
+}
